@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BharatPrep — Live Quiz &amp; Mock Test</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04b88da7fbb87142===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4332',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C1ECD4',
+        'on-primary-container': '#002114',
+        'secondary': '#B45309',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFDBCA',
+        'on-secondary-container': '#331200',
+        'surface': '#EBF1EC',
+        'surface-paper': '#F5F3EB',
+        'surface-container': '#F0EDDE',
+        'surface-card': '#FDFCF8',
+        'on-surface': '#161D19',
+        'on-surface-variant': '#41624A',
+        'outline': '#C1C8C2',
+        'outline-strong': '#1B4332',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .graph-paper-bg {
+      background-image:
+        linear-gradient(to right, rgba(27, 67, 50, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(27, 67, 50, 0.04) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-surface graph-paper-bg relative">
+
+    <!-- Focused Distraction-Free Contextual Header -->
+    <header class="sticky top-0 z-30 bg-surface-card border-b border-outline px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../home-hub/HomeHub.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Exit quiz to Home Hub" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-card text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Daily Polity &amp; CA Sprint</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">UPSC · STATE PSC</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span id="quiz-timer" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-secondary-container bg-secondary-container px-2.5 py-1 rounded-full tabular-nums">00:18:42</span>
+        <button id="palette-open-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open question palette" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-card text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grid_view</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Progress & Bilingual Controls Strip -->
+    <div class="bg-surface-paper border-b border-outline px-page-margin py-2.5 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Q 04 / 25</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">+2.0 / -0.66</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="lang-toggle-btn" type="button" class="inline-flex items-center gap-1 rounded-full bg-surface-card border border-outline px-2.5 py-1 font-mono text-mono-sm text-on-surface transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">translate</span>
+          <span id="lang-label" data-design-text-token="mono-sm">EN → हिंदी</span>
+        </button>
+        <button id="bookmark-btn" type="button" aria-label="Bookmark question" aria-pressed="false" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-card border border-outline text-on-surface-variant hover:text-primary">
+          <span id="bookmark-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Thin Progress Track -->
+    <div class="w-full h-1 bg-outline">
+      <div class="h-1 bg-primary w-1/6"></div>
+    </div>
+
+    <!-- Main Question & Options Area -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Question Stem -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-secondary-container bg-secondary-container px-2 py-0.5 rounded-sm uppercase">INDIAN POLITY · PYQ 2023</span>
+          <span id="review-badge" hidden data-design-text-token="label-sm" class="rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-0.5 font-label text-label-sm">Marked for Review</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <p id="q-intro" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+            Consider the following statements regarding the Finance Commission of India:
+          </p>
+          <ol class="flex flex-col gap-gutter-xs pl-4 list-decimal font-body text-body-md text-on-surface">
+            <li id="q-stmt-1" class="text-pretty">It is a quasi-judicial body constituted under Article 280 of the Constitution.</li>
+            <li id="q-stmt-2" class="text-pretty">Its recommendations are strictly binding on the Union Government.</li>
+          </ol>
+          <p id="q-ask" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            Which of the statements given above is/are correct?
+          </p>
+        </div>
+      </section>
+
+      <!-- Answer Options (A / B / C / D) -->
+      <section aria-label="Answer options" class="flex flex-col gap-gutter-sm">
+        <button type="button" data-option="A" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="quiz-option w-full text-left rounded bg-surface-card border border-outline p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="mono-md" class="opt-badge shrink-0 w-8 h-8 rounded-full bg-surface border border-outline flex items-center justify-center font-mono text-mono-md text-on-surface">A</span>
+          <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-on-surface">1 only</span>
+        </button>
+
+        <button type="button" data-option="B" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="quiz-option w-full text-left rounded bg-surface-card border border-outline p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="mono-md" class="opt-badge shrink-0 w-8 h-8 rounded-full bg-surface border border-outline flex items-center justify-center font-mono text-mono-md text-on-surface">B</span>
+          <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-on-surface">2 only</span>
+        </button>
+
+        <button type="button" data-option="C" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="quiz-option w-full text-left rounded bg-surface-card border border-outline p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="mono-md" class="opt-badge shrink-0 w-8 h-8 rounded-full bg-surface border border-outline flex items-center justify-center font-mono text-mono-md text-on-surface">C</span>
+          <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-on-surface">Both 1 and 2</span>
+        </button>
+
+        <button type="button" data-option="D" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="quiz-option w-full text-left rounded bg-surface-card border border-outline p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="mono-md" class="opt-badge shrink-0 w-8 h-8 rounded-full bg-surface border border-outline flex items-center justify-center font-mono text-mono-md text-on-surface">D</span>
+          <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-on-surface">Neither 1 nor 2</span>
+        </button>
+      </section>
+
+      <!-- Clear Response Utility -->
+      <div class="flex items-center justify-between">
+        <button id="clear-btn" type="button" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">
+          Clear selection
+        </button>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Avg time: 42s</span>
+      </div>
+
+    </main>
+
+    <!-- Fixed Bottom Quiz Action Dock -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-surface-card border-t border-outline px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+      <button type="button" aria-label="Previous question" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+      </button>
+
+      <button id="mark-review-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="flex-1 inline-flex items-center justify-center rounded-full bg-surface-card text-primary border border-outline-strong px-gutter-sm py-2.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-primary-container">
+        <span data-design-text-token="label-md">Mark for Review</span>
+      </button>
+
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center gap-1 rounded-full bg-primary text-on-primary px-gutter-sm py-2.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:opacity-90">
+        <span data-design-text-token="label-md">Save &amp; Next</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+      </button>
+    </footer>
+
+    <!-- Question Palette Drawer (Hidden by default) -->
+    <div id="palette-drawer" hidden class="fixed inset-0 z-40 max-w-md mx-auto bg-on-surface/40 flex flex-col justify-end">
+      <div class="bg-surface-card border-t border-outline rounded-t-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Question Palette</h2>
+          <button id="palette-close-btn" type="button" aria-label="Close question palette" class="w-8 h-8 rounded-full border border-outline flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md font-body text-body-sm text-on-surface-variant">
+          <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-primary inline-block"></span> Answered (3)</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-secondary inline-block"></span> Marked (1)</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-surface border border-outline inline-block"></span> Unvisited (21)</span>
+        </div>
+
+        <div class="grid grid-cols-5 gap-gutter-sm">
+          <button type="button" class="h-10 rounded bg-primary text-on-primary font-mono text-mono-sm tabular-nums">01</button>
+          <button type="button" class="h-10 rounded bg-primary text-on-primary font-mono text-mono-sm tabular-nums">02</button>
+          <button type="button" class="h-10 rounded bg-secondary text-on-secondary font-mono text-mono-sm tabular-nums">03</button>
+          <button type="button" class="h-10 rounded bg-primary-container text-on-primary-container border border-outline-strong font-mono text-mono-sm tabular-nums">04</button>
+          <button type="button" class="h-10 rounded bg-primary text-on-primary font-mono text-mono-sm tabular-nums">05</button>
+          <button type="button" class="h-10 rounded bg-surface border border-outline text-on-surface font-mono text-mono-sm tabular-nums">06</button>
+          <button type="button" class="h-10 rounded bg-surface border border-outline text-on-surface font-mono text-mono-sm tabular-nums">07</button>
+          <button type="button" class="h-10 rounded bg-surface border border-outline text-on-surface font-mono text-mono-sm tabular-nums">08</button>
+          <button type="button" class="h-10 rounded bg-surface border border-outline text-on-surface font-mono text-mono-sm tabular-nums">09</button>
+          <button type="button" class="h-10 rounded bg-surface border border-outline text-on-surface font-mono text-mono-sm tabular-nums">10</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const options = document.querySelectorAll('.quiz-option');
+      const clearBtn = document.getElementById('clear-btn');
+      const markBtn = document.getElementById('mark-review-btn');
+      const reviewBadge = document.getElementById('review-badge');
+      const paletteOpen = document.getElementById('palette-open-btn');
+      const paletteClose = document.getElementById('palette-close-btn');
+      const paletteDrawer = document.getElementById('palette-drawer');
+      const langBtn = document.getElementById('lang-toggle-btn');
+      const langLabel = document.getElementById('lang-label');
+      const bookmarkBtn = document.getElementById('bookmark-btn');
+      const bookmarkIcon = document.getElementById('bookmark-icon');
+
+      let isHindi = false;
+      let isMarked = false;
+
+      const copy = {
+        en: {
+          intro: 'Consider the following statements regarding the Finance Commission of India:',
+          s1: 'It is a quasi-judicial body constituted under Article 280 of the Constitution.',
+          s2: 'Its recommendations are strictly binding on the Union Government.',
+          ask: 'Which of the statements given above is/are correct?',
+          opts: ['1 only', '2 only', 'Both 1 and 2', 'Neither 1 nor 2'],
+          toggle: 'EN → हिंदी'
+        },
+        hi: {
+          intro: 'भारत के वित्त आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:',
+          s1: 'यह संविधान के अनुच्छेद 280 के तहत गठित एक अर्ध-न्यायिक निकाय है।',
+          s2: 'इसकी सिफारिशें केंद्र सरकार पर पूरी तरह बाध्यकारी होती हैं।',
+          ask: 'उपर्युक्त में से कौन-सा/से कथन सही है/हैं?',
+          opts: ['केवल 1', 'केवल 2', '1 और 2 दोनों', 'न तो 1, न ही 2'],
+          toggle: 'हिंदी → EN'
+        }
+      };
+
+      function clearSelection() {
+        options.forEach((opt) => {
+          opt.classList.remove('bg-primary-container', 'border-outline-strong');
+          opt.classList.add('bg-surface-card', 'border-outline');
+          const badge = opt.querySelector('.opt-badge');
+          badge.classList.remove('bg-primary', 'text-on-primary', 'border-outline-strong');
+          badge.classList.add('bg-surface', 'text-on-surface', 'border-outline');
+        });
+      }
+
+      options.forEach((opt) => {
+        opt.addEventListener('click', () => {
+          clearSelection();
+          opt.classList.remove('bg-surface-card', 'border-outline');
+          opt.classList.add('bg-primary-container', 'border-outline-strong');
+          const badge = opt.querySelector('.opt-badge');
+          badge.classList.remove('bg-surface', 'text-on-surface', 'border-outline');
+          badge.classList.add('bg-primary', 'text-on-primary', 'border-outline-strong');
+        });
+      });
+
+      clearBtn.addEventListener('click', clearSelection);
+
+      markBtn.addEventListener('click', () => {
+        isMarked = !isMarked;
+        reviewBadge.hidden = !isMarked;
+      });
+
+      paletteOpen.addEventListener('click', () => {
+        paletteDrawer.hidden = false;
+      });
+      paletteClose.addEventListener('click', () => {
+        paletteDrawer.hidden = true;
+      });
+
+      bookmarkBtn.addEventListener('click', () => {
+        const pressed = bookmarkBtn.getAttribute('aria-pressed') === 'true';
+        bookmarkBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        bookmarkIcon.style.fontVariationSettings = pressed ? "'FILL' 0" : "'FILL' 1";
+      });
+
+      langBtn.addEventListener('click', () => {
+        isHindi = !isHindi;
+        const c = isHindi ? copy.hi : copy.en;
+        document.getElementById('q-intro').textContent = c.intro;
+        document.getElementById('q-stmt-1').textContent = c.s1;
+        document.getElementById('q-stmt-2').textContent = c.s2;
+        document.getElementById('q-ask').textContent = c.ask;
+        langLabel.textContent = c.toggle;
+        document.querySelectorAll('.opt-text').forEach((el, idx) => {
+          el.textContent = c.opts[idx];
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

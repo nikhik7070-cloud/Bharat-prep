@@ -1,0 +1,6 @@
+{
+  "name": "BharatPrep",
+  "description": "Bilingual All-India competitive exam prep hub with live mock tests, PYQs, and NCERT library reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

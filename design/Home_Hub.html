@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BharatPrep — Home Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04b88da7fbb87142===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4332',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C1ECD4',
+        'on-primary-container': '#002114',
+        'secondary': '#B45309',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFDBCA',
+        'on-secondary-container': '#331200',
+        'surface': '#EBF1EC',
+        'surface-paper': '#F5F3EB',
+        'surface-container': '#F0EDDE',
+        'surface-card': '#FDFCF8',
+        'on-surface': '#161D19',
+        'on-surface-variant': '#41624A',
+        'outline': '#C1C8C2',
+        'outline-strong': '#1B4332',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .graph-paper-bg {
+      background-image:
+        linear-gradient(to right, rgba(27, 67, 50, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(27, 67, 50, 0.045) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-surface graph-paper-bg relative">
+
+    <!-- Three-Slot Framed Crest Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline px-page-margin py-3 grid grid-cols-3 items-center">
+      <div class="flex items-center justify-start">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open study profile" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-card text-on-surface border border-outline transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        </button>
+      </div>
+
+      <div class="flex items-center justify-center gap-1.5">
+        <span class="font-headline text-headline-md text-primary tracking-tight" data-design-text-token="headline-md">BharatPrep</span>
+      </div>
+
+      <div class="flex items-center justify-end">
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-1 font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          <span data-design-text-token="label-sm" class="tabular-nums">14d</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Study Flow -->
+    <main class="flex-1 flex flex-col pb-24">
+
+      <!-- Hero & Search Band -->
+      <section class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md border-b border-outline">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase">THURSDAY · STUDY DESK</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">
+            Master every
+            <span class="relative inline-block whitespace-nowrap">
+              <span class="relative z-10">All-India</span>
+              <svg class="absolute -bottom-1 left-0 w-full h-2.5 text-secondary pointer-events-none" viewBox="0 0 120 12" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2 8.5C32 3.5 88 2.5 118 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            exam, one session at a time.
+          </h1>
+        </div>
+
+        <!-- Search-first bar -->
+        <label class="relative flex items-center w-full">
+          <span class="material-symbols-outlined text-on-surface-variant text-title-md absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search UPSC, SSC, JEE, NEET, or NCERT books" aria-label="Search exams, quizzes, and books" class="w-full rounded-full bg-surface-card border border-outline pl-10 pr-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-outline-strong focus:ring-1 focus:ring-primary">
+        </label>
+
+        <!-- Exam Track Filter Pills -->
+        <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-0.5" role="tablist" aria-label="Exam tracks">
+          <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-track="all" aria-pressed="true" type="button" class="track-chip shrink-0 inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-md py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">All Exams</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-track="upsc" aria-pressed="false" type="button" class="track-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card text-on-surface border border-outline px-gutter-md py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+            <span data-design-text-token="label-md">UPSC CSE</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-track="ssc" aria-pressed="false" type="button" class="track-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card text-on-surface border border-outline px-gutter-md py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+            <span data-design-text-token="label-md">SSC &amp; Banking</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-track="jee" aria-pressed="false" type="button" class="track-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card text-on-surface border border-outline px-gutter-md py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+            <span data-design-text-token="label-md">JEE &amp; NEET</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-track="state" aria-pressed="false" type="button" class="track-chip shrink-0 inline-flex items-center justify-center rounded-full bg-surface-card text-on-surface border border-outline px-gutter-md py-1.5 font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-outline-strong">
+            <span data-design-text-token="label-md">State PSC</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Today's Live All-India Mock Banner -->
+      <section class="px-page-margin py-gutter-lg border-b border-outline">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-md bg-surface-card border border-outline-strong p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">ALL-INDIA LIVE MOCK</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">EN / हिंदी</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Daily Current Affairs &amp; Polity Sprint</h2>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">25 Qs · 20 mins · +2 / -0.66</p>
+          </header>
+          <div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              Bilingual test covering Union Budget highlights, Article 280 Finance Commission, and ISRO missions.
+            </p>
+          </div>
+          <footer>
+            <a href="../live-quiz/LiveQuiz.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg">Start Daily Quiz</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Warm Paper Lower Band: Books & Exam Mock Tests -->
+      <div class="bg-surface-paper flex-1 flex flex-col">
+
+        <!-- Categorized NCERT & Reference Books Shelf -->
+        <section class="py-gutter-lg border-b border-outline flex flex-col gap-gutter-md">
+          <div class="px-page-margin flex items-baseline justify-between gap-gutter-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">NCERT &amp; Books</h2>
+            <button type="button" class="shrink-0 font-label text-label-md text-primary hover:underline" data-design-text-token="label-md">All 140+</button>
+          </div>
+
+          <div class="flex items-stretch gap-gutter-md overflow-x-auto no-scrollbar px-page-margin">
+            <!-- Book 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="shrink-0 w-48 rounded-md bg-surface-card border border-outline p-gutter-sm flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAgNKe3TIHLgpPhJWuJmSWKQDXPuRSro_uwPD7tv7lNFT37hj9q1wbEg5Kq9MJz2kgTl4rtPJ0GIWN0Q1VShwjo8XN6ExRNoI0aA-4S0H_nkUjZ05RGea7O7LOTbzhUsHf8IHfoAHyiQesrwfbwheAdlZrT80bNBPHz3JvdZ-Si3AHaB_tJqpsGleLyUq5SUDXlvbUHbS2-D03srxG49IKByyET5KE2cE1YzUjfrUdchmL0Qzg" alt="Indian Polity textbook cover" class="w-full h-36 object-cover rounded-sm border border-outline" data-stitch-original-src="46b882b5ac0a51e6===../../images/book_polity.jpg">
+              <div class="flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">UPSC · STATE</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-snug">Indian Polity</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">M. Laxmikanth · 7th Ed.</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Ch. 12 · Offline</span>
+              </div>
+            </article>
+
+            <!-- Book 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="shrink-0 w-48 rounded-md bg-surface-card border border-outline p-gutter-sm flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI7SF-MA_MT5b8YHrwA7DR4tLRXLEA9J8jd8jQVmUb987aaNXWjZVT84c6bODjkS7L3u-d7txXDbYIMGkEvOnSet6_WEDzbzD2gylZq3AeowFFVkps9rz5FVu_79W21mz-4-jVNCaQgxNNeMJqivlqJ67BzvO2i6Bas5xsTDueW057OUzCIsYS0UPNra7Dyf5By4XWySyeUdPP5y6Weej3hN0lwYl-R70uuG9Gs3oATYvn3DwPfw" alt="NCERT Class 12 Physics textbook cover" class="w-full h-36 object-cover rounded-sm border border-outline" data-stitch-original-src="d639316fd0fff601===../../images/book_physics.jpg">
+              <div class="flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">JEE · NEET</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-snug">NCERT Physics XII</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Part I &amp; II · Optics</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">14 Chapters · PDF</span>
+              </div>
+            </article>
+
+            <!-- Book 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="shrink-0 w-48 rounded-md bg-surface-card border border-outline p-gutter-sm flex flex-col gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzYICWWbi-3iQyLK12nf5ITOB-bJOgk3gv2HJTJCBvpXWH9oIQr3HM7IZTHbpb9uT2CfQcDYsDhKwyBLJlmVhZ_OR7cGJ6tRa2TnHXIauvwRh1bsamUF_MU_GKhPgT7ODCWJFlX2XQYkEmiW8ywMa4w7R3y33-NccBHK19z2gN9g95b0CzacP6O6TjWnfaofsos7So12_MpHNlYy8kT5szbhM42pDIiQGOOLm38pqcfDM0Hr0" alt="Quantitative Aptitude textbook cover" class="w-full h-36 object-cover rounded-sm border border-outline" data-stitch-original-src="f31e09fae34487aa===../../images/book_quant.jpg">
+              <div class="flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">SSC · BANKING</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-snug">Quant &amp; Reasoning</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">R.S. Aggarwal · Solved</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">42 Topics · Notes</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Mock Tests & PYQ Bank -->
+        <section class="px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Exam Mock Tests &amp; PYQs</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">4 READY</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm" id="mock-list">
+            <a href="../live-quiz/LiveQuiz.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-exam="ssc" class="mock-item w-full rounded bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">SSC CGL Tier-1 Full Mock #14</h3>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">100 Qs · 60 mins · Bilingual</p>
+            </a>
+
+            <a href="../live-quiz/LiveQuiz.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-exam="jee" class="mock-item w-full rounded bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">JEE Main 2025 Shift-1 Physics PYQ</h3>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">30 Qs · 45 mins · +4 / -1</p>
+            </a>
+
+            <a href="../live-quiz/LiveQuiz.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-exam="state" class="mock-item w-full rounded bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">UPPSC &amp; BPSC State GK Paper-I</h3>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">50 Qs · 40 mins · Hindi &amp; EN</p>
+            </a>
+
+            <a href="../live-quiz/LiveQuiz.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-exam="upsc" class="mock-item w-full rounded bg-surface-card border border-outline p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:border-outline-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">UPSC Prelims CSAT Reasoning Set</h3>
+                <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">40 Qs · 50 mins · +2.5 / -0.83</p>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-surface-card border-t border-outline px-gutter-sm py-2 grid grid-cols-4 items-center">
+      <a href="HomeHub.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Explore</span>
+      </a>
+      <a href="../live-quiz/LiveQuiz.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">quiz</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Mock Tests</span>
+      </a>
+      <a href="#books" class="flex flex-col items-center justify-center gap-0.5 py-1 text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">library_books</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Library</span>
+      </a>
+      <a href="#profile" class="flex flex-col items-center justify-center gap-0.5 py-1 text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.track-chip');
+      const mocks = document.querySelectorAll('.mock-item');
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const selected = chip.getAttribute('data-track');
+          chips.forEach((c) => {
+            const isActive = c === chip;
+            c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            c.classList.toggle('bg-primary', isActive);
+            c.classList.toggle('text-on-primary', isActive);
+            c.classList.toggle('bg-surface-card', !isActive);
+            c.classList.toggle('text-on-surface', !isActive);
+            c.classList.toggle('border', !isActive);
+            c.classList.toggle('border-outline', !isActive);
+          });
+
+          mocks.forEach((item) => {
+            const exam = item.getAttribute('data-exam');
+            const show = selected === 'all' || exam === selected;
+            item.hidden = !show;
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
